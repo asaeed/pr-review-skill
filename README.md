@@ -45,3 +45,16 @@ The skill will:
 2. Present a numbered list of findings + the priority list it used
 3. Let you reply with the issue numbers to post (e.g. `1, 3, 5`) — or ask for priority tweaks
 4. Post the selected findings as inline diff comments in one review
+
+## Teams PR Review (`/teams-pr-review`)
+
+A companion skill, installed into the Claude profiles only. It searches your Microsoft Teams chats for PR links people sent you, drops PRs that are merged, closed or already approved by you, lists what's left, and runs `/pr-review` on the one you pick.
+
+Needs the claude.ai Microsoft 365 connector and `gh`.
+
+```
+/teams-pr-review                      # last 3 days, all chats
+/teams-pr-review from Dana            # one sender
+/teams-pr-review the platform chat    # one chat
+/teams-pr-review past 24 hours        # custom window
+```
